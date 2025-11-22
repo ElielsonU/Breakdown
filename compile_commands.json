@@ -1,0 +1,41 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-Iinclude",
+      "-o",
+      "breakdown",
+      "src/Ball.cpp"
+    ],
+    "directory": "/home/dolphinho/Documentos/DEV/SFML/breakdown",
+    "file": "/home/dolphinho/Documentos/DEV/SFML/breakdown/src/Ball.cpp",
+    "output": "/home/dolphinho/Documentos/DEV/SFML/breakdown/breakdown"
+  },
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-Iinclude",
+      "-o",
+      "breakdown",
+      "src/Game.cpp"
+    ],
+    "directory": "/home/dolphinho/Documentos/DEV/SFML/breakdown",
+    "file": "/home/dolphinho/Documentos/DEV/SFML/breakdown/src/Game.cpp",
+    "output": "/home/dolphinho/Documentos/DEV/SFML/breakdown/breakdown"
+  },
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-Iinclude",
+      "-o",
+      "breakdown",
+      "src/main.cpp"
+    ],
+    "directory": "/home/dolphinho/Documentos/DEV/SFML/breakdown",
+    "file": "/home/dolphinho/Documentos/DEV/SFML/breakdown/src/main.cpp",
+    "output": "/home/dolphinho/Documentos/DEV/SFML/breakdown/breakdown"
+  }
+]
